@@ -58,5 +58,53 @@ java constructor is invoked at the time of object creation. It construct the val
 ### Default Constructor:
 
 A constructor that have no parameter is known as default constructor.
+
+Example:
+
+public class Defaultconstructor{
+
+public Defaultconstructor(){
+
+System.out.println(" I am inside default constructor");
+
+}
+
+public static void main(string[] aargs){
+
+Defaultconstructor mdc=new Defaultconstructor();
+
+}
+
+}
 ### Parameterized Constructor:
 A constructor that have parmeter known as parameterizedconstructor.
+
+Example:
+
+class Rectangle{
+
+int length;
+
+int width;
+
+Rectangle (int len,int wid)
+
+{ length=len;
+width=wid;
+
+}
+
+}
+
+class RectangleDemo{
+
+public static void main(string [] args)
+
+{ Rectangle r1=new Rectangle(20,10);
+
+System.out.println(Length of Rectangle1:"+r1.length);
+System.out.println("Width of Rectangle1:"+r1.width);
+
+}
+
+}
