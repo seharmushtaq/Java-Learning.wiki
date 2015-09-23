@@ -5,6 +5,7 @@ Modifiers are the keywords that we add to those definitions to change their mean
 1. Java Access Modifier
 
 1. Non Access Modifier:
+
 To use a modifier we include its keyword in the definition of class, method,or variable. The modifier procedes the rest of statements,as in the following Example:
 
 Public class className{
