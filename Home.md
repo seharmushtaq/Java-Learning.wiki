@@ -30,6 +30,8 @@ Java provide a number of access modifiers to set  access level for classes,varia
 1. Visible to the class only (private).
 1. Visible to the world(public). 
 1. Visible to the package and all subclasses(protected).
+
+
 ### Non Access Modifiers:
 
 Java provide a number of non access modifiers to achieve many other functionality.
