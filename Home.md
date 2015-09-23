@@ -59,7 +59,7 @@ java constructor is invoked at the time of object creation. It construct the val
 
 A constructor that have no parameter is known as default constructor.
 
-Example:
+### Example:
 
 public class Defaultconstructor{
 
@@ -79,7 +79,7 @@ Defaultconstructor mdc=new Defaultconstructor();
 ### Parameterized Constructor:
 A constructor that have parmeter known as parameterizedconstructor.
 
-Example:
+### Example:
 
 class Rectangle{
 
