@@ -35,6 +35,8 @@ Java provide a number of access modifiers to set  access level for classes,varia
 ### Non Access Modifiers:
 
 Java provide a number of non access modifiers to achieve many other functionality.
+
+
 1. The static modifier to create class, methods and variables.
 1. The final modifiers for finalizing the implementation of classes, methods and variables.
 1. The abstract modifier for creatingabstract classes and methods.
