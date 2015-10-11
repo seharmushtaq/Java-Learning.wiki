@@ -1,10 +1,12 @@
-String Class
+## String Class
 
 String is a sequence of charcter for e.g. "Hello" is a string of 5 charcters.In java string is an immutable object which means it is constant and cannot be changed once it has been created.
 
-String Methods:
+## String Methods:
 
-The java.lang.String class provide a lot of methods to work on string.By the help of these methods we can performes operation on stringsuch as concating, searching,comparing,converting,replacing string etc. 1-Char charAt(int index)
+The java.lang.String class provide a lot of methods to work on string.By the help of these methods we can performes operation on stringsuch as concating, searching,comparing,converting,replacing string etc.
+
+ 1-Char charAt(int index)
 
 Return the charcter at specific index.
 
@@ -52,10 +54,10 @@ Replace the charcter with specific charcter.
 
 It eleminate white spaces before and after string.
 
-Mutable object:
+## Mutable object:
 
 When you have a reference to an instance of an object the content of that instance can be alterd.
 
-Immutable object:
+## Immutable object:
 
 When you have areference of an instance of an object the content of that instance can not be alterd.
